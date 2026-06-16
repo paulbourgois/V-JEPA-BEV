@@ -1,0 +1,95 @@
++ export MASTER_PORT=25679
++ MASTER_PORT=25679
+++ hostname
++ export MASTER_ADDR=i39
++ MASTER_ADDR=i39
++ export NCCL_DEBUG=INFO
++ NCCL_DEBUG=INFO
++ '[' -n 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 ']'
++ export WANDB_API_KEY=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
++ WANDB_API_KEY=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
++ export WANDB_MODE=online
++ WANDB_MODE=online
++ export WANDB_MODE=online
++ WANDB_MODE=online
++ source /home/bourgois/miniconda3/etc/profile.d/conda.sh
+++ export CONDA_EXE=/home/bourgois/miniconda3/bin/conda
+++ CONDA_EXE=/home/bourgois/miniconda3/bin/conda
+++ export _CONDA_EXE=/home/bourgois/miniconda3/bin/conda
+++ _CONDA_EXE=/home/bourgois/miniconda3/bin/conda
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ export CONDA_PYTHON_EXE=/home/bourgois/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/home/bourgois/miniconda3/bin/python
+++ export _CONDA_ROOT=/home/bourgois/miniconda3
+++ _CONDA_ROOT=/home/bourgois/miniconda3
+++ '[' -z x ']'
++ conda activate /home/bourgois/miniconda3/envs/bevdiffuser
++ local cmd=activate
++ case "$cmd" in
++ __conda_activate activate /home/bourgois/miniconda3/envs/bevdiffuser
++ '[' -n '' ']'
++ local ask_conda
+++ PS1=
+++ __conda_exe shell.posix activate /home/bourgois/miniconda3/envs/bevdiffuser
+++ '[' -n '' ']'
+++ /home/bourgois/miniconda3/bin/conda shell.posix activate /home/bourgois/miniconda3/envs/bevdiffuser
++ ask_conda='export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+PS1='\''(bevdiffuser) '\''
+export PATH='\''/home/bourgois/miniconda3/envs/bevdiffuser/bin:/home/bourgois/miniconda3/condabin:/home/bourgois/.local/bin:/home/bourgois/bin:/usr/lib64/ccache:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_PROMPT_MODIFIER='\''(bevdiffuser) '\''
+export CONDA_EXE='\''/home/bourgois/miniconda3/bin/conda'\''
+export _CONDA_EXE='\''/home/bourgois/miniconda3/bin/conda'\''
+export CONDA_PYTHON_EXE='\''/home/bourgois/miniconda3/bin/python'\''
+export _CONDA_ROOT='\''/home/bourgois/miniconda3'\'''
++ eval 'export _CE_M='\'''\''
+export _CE_CONDA='\'''\''
+PS1='\''(bevdiffuser) '\''
+export PATH='\''/home/bourgois/miniconda3/envs/bevdiffuser/bin:/home/bourgois/miniconda3/condabin:/home/bourgois/.local/bin:/home/bourgois/bin:/usr/lib64/ccache:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin'\''
+export CONDA_SHLVL='\''1'\''
+export CONDA_PROMPT_MODIFIER='\''(bevdiffuser) '\''
+export CONDA_EXE='\''/home/bourgois/miniconda3/bin/conda'\''
+export _CONDA_EXE='\''/home/bourgois/miniconda3/bin/conda'\''
+export CONDA_PYTHON_EXE='\''/home/bourgois/miniconda3/bin/python'\''
+export _CONDA_ROOT='\''/home/bourgois/miniconda3'\'''
+++ export _CE_M=
+++ _CE_M=
+++ export _CE_CONDA=
+++ _CE_CONDA=
+++ PS1='(bevdiffuser) '
+++ export PATH=/home/bourgois/miniconda3/envs/bevdiffuser/bin:/home/bourgois/miniconda3/condabin:/home/bourgois/.local/bin:/home/bourgois/bin:/usr/lib64/ccache:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin
+++ PATH=/home/bourgois/miniconda3/envs/bevdiffuser/bin:/home/bourgois/miniconda3/condabin:/home/bourgois/.local/bin:/home/bourgois/bin:/usr/lib64/ccache:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/opt/puppetlabs/bin
+++ export CONDA_SHLVL=1
+++ CONDA_SHLVL=1
+++ export 'CONDA_PROMPT_MODIFIER=(bevdiffuser) '
+++ CONDA_PROMPT_MODIFIER='(bevdiffuser) '
+++ export CONDA_EXE=/home/bourgois/miniconda3/bin/conda
+++ CONDA_EXE=/home/bourgois/miniconda3/bin/conda
+++ export _CONDA_EXE=/home/bourgois/miniconda3/bin/conda
+++ _CONDA_EXE=/home/bourgois/miniconda3/bin/conda
+++ export CONDA_PYTHON_EXE=/home/bourgois/miniconda3/bin/python
+++ CONDA_PYTHON_EXE=/home/bourgois/miniconda3/bin/python
+++ export _CONDA_ROOT=/home/bourgois/miniconda3
+++ _CONDA_ROOT=/home/bourgois/miniconda3
++ __conda_hashr
++ '[' -n '' ']'
++ '[' -n '' ']'
++ hash -r
++ cd /home/bourgois/Project/BEVFormer
++ export PYTHONPATH=/home/bourgois/Project/BEVFormer:/home/bourgois/Project/BEVFormer/tools:
++ PYTHONPATH=/home/bourgois/Project/BEVFormer:/home/bourgois/Project/BEVFormer/tools:
++ CONFIG=projects/configs/bevformer/bevformer_adapter_jepa_instance_tracking.py
++ WORKDIR=/transfer/NaTaMaPa
++ mkdir -p /home/bourgois/Project/BEVFormer/slurm_logs
++ mkdir -p /transfer/NaTaMaPa
++ srun bash -c '
+  TORCHRUN_ARGS="--node_rank=${SLURM_PROCID}      --master_addr=${MASTER_ADDR}      --master_port=${MASTER_PORT}      --nnodes=${SLURM_NNODES}      --nproc_per_node=2"
+
+  torchrun ${TORCHRUN_ARGS} tools/train.py     projects/configs/bevformer/bevformer_adapter_jepa_instance_tracking.py     --launcher pytorch     --work-dir /transfer/NaTaMaPa
+
+'
++ tee /transfer/NaTaMaPa/train_2895828.log

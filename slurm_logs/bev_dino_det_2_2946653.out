@@ -1,0 +1,128 @@
+WARNING:torch.distributed.run:
+*****************************************
+Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+*****************************************
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "tools/train.py", line 263, in <module>
+  File "tools/train.py", line 263, in <module>
+  File "tools/train.py", line 263, in <module>
+  File "tools/train.py", line 263, in <module>
+    main()        
+main()main()      File "tools/train.py", line 105, in main
+main()
+
+
+  File "tools/train.py", line 105, in main
+  File "tools/train.py", line 105, in main
+  File "tools/train.py", line 105, in main
+    cfg = Config.fromfile(args.config)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 331, in fromfile
+    cfg = Config.fromfile(args.config)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 331, in fromfile
+    cfg = Config.fromfile(args.config)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 331, in fromfile
+    cfg = Config.fromfile(args.config)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 331, in fromfile
+    cfg_dict, cfg_text = Config._file2dict(filename,
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 261, in _file2dict
+    cfg_dict, cfg_text = Config._file2dict(filename,
+    cfg_dict, cfg_text = Config._file2dict(filename,  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 261, in _file2dict
+
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 261, in _file2dict
+        cfg_dict, cfg_text = Config._file2dict(filename,cfg_dict = Config._substitute_base_vars(cfg_dict, base_var_dict,    
+
+cfg_dict = Config._substitute_base_vars(cfg_dict, base_var_dict,    
+cfg_dict = Config._substitute_base_vars(cfg_dict, base_var_dict,  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 149, in _substitute_base_vars
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 261, in _file2dict
+
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 149, in _substitute_base_vars
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 149, in _substitute_base_vars
+    cfg = copy.deepcopy(cfg)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 146, in deepcopy
+    cfg = copy.deepcopy(cfg)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 146, in deepcopy
+    cfg = copy.deepcopy(cfg)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 146, in deepcopy
+    cfg_dict = Config._substitute_base_vars(cfg_dict, base_var_dict,
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/mmcv/utils/config.py", line 149, in _substitute_base_vars
+    cfg = copy.deepcopy(cfg)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 146, in deepcopy
+    y = copier(x, memo)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+    y = copier(x, memo)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+    y = copier(x, memo)
+      File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+y = copier(x, memo)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 161, in deepcopy
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 161, in deepcopy
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 161, in deepcopy
+        rv = reductor(4)
+rv = reductor(4)
+TypeErrorTypeError    : : y[deepcopy(key, memo)] = deepcopy(value, memo)cannot pickle 'module' objectcannot pickle 'module' object
+
+
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/copy.py", line 161, in deepcopy
+    rv = reductor(4)
+TypeError: cannot pickle 'module' object
+    rv = reductor(4)
+TypeError: cannot pickle 'module' object
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 3406905) of binary: /home/bourgois/miniconda3/envs/bevdiffuser/bin/python
+Traceback (most recent call last):
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/bin/torchrun", line 8, in <module>
+    sys.exit(main())
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 345, in wrapper
+    return f(*args, **kwargs)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/torch/distributed/run.py", line 719, in main
+    run(args)
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/torch/distributed/run.py", line 710, in run
+    elastic_launch(
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 131, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/bourgois/miniconda3/envs/bevdiffuser/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 259, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-05-26_05:06:50
+  host      : ixl02.izar.cluster
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 3406906)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[2]:
+  time      : 2026-05-26_05:06:50
+  host      : ixl02.izar.cluster
+  rank      : 2 (local_rank: 2)
+  exitcode  : 1 (pid: 3406907)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+[3]:
+  time      : 2026-05-26_05:06:50
+  host      : ixl02.izar.cluster
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 3406908)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-05-26_05:06:50
+  host      : ixl02.izar.cluster
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 3406905)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+srun: error: ixl02: task 0: Exited with exit code 1
+srun: Terminating StepId=2946653.0

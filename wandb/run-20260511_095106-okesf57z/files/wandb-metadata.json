@@ -1,0 +1,255 @@
+{
+    "os": "Linux-5.14.0-70.30.1.el9_0.x86_64-x86_64-with-glibc2.17",
+    "python": "3.8.20",
+    "heartbeatAt": "2026-05-11T07:51:09.602848",
+    "startedAt": "2026-05-11T07:51:06.792130",
+    "docker": null,
+    "cuda": null,
+    "args": [
+        "projects/configs/bevformer/finetune_ego.py",
+        "--launcher",
+        "pytorch",
+        "--work-dir",
+        "/transfer/NaTaMaPa/bev_small_map"
+    ],
+    "state": "running",
+    "program": "tools/train.py",
+    "codePath": "tools/train.py",
+    "git": {
+        "remote": "https://github.com/masadj415/BEVFormer.git",
+        "commit": "e2537543ee726a7c14fb6ebd2187c1c5a9c13702"
+    },
+    "email": "paulbourgois03@gmail.com",
+    "root": "/home/bourgois/Project/BEVFormer",
+    "host": "ixl02",
+    "username": "bourgois",
+    "executable": "/home/bourgois/miniconda3/envs/bevdiffuser/bin/python",
+    "cpu_count": 40,
+    "cpu_count_logical": 40,
+    "cpu_freq": {
+        "current": 3894.8994999999995,
+        "min": 800.0,
+        "max": 3900.0
+    },
+    "cpu_freq_per_core": [
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3719.761,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        },
+        {
+            "current": 3900.0,
+            "min": 800.0,
+            "max": 3900.0
+        }
+    ],
+    "disk": {
+        "total": 49.9755859375,
+        "used": 5.91937255859375
+    },
+    "gpu": "Tesla V100-SXM2-32GB",
+    "gpu_count": 2,
+    "gpu_devices": [
+        {
+            "name": "Tesla V100-SXM2-32GB",
+            "memory_total": 34359738368
+        },
+        {
+            "name": "Tesla V100-SXM2-32GB",
+            "memory_total": 34359738368
+        }
+    ],
+    "memory": {
+        "total": 755.042049407959
+    }
+}

@@ -1,0 +1,46 @@
+wandb_version: 1
+
+model:
+  desc: null
+  value: BEVFormerVJepa
+task:
+  desc: null
+  value: ego_trajectory
+_wandb:
+  desc: null
+  value:
+    python_version: 3.8.20
+    cli_version: 0.15.8
+    framework: torch
+    is_jupyter_run: false
+    is_kaggle_kernel: false
+    start_time: 1778592471.940297
+    t:
+      1:
+      - 1
+      - 5
+      - 37
+      - 38
+      - 41
+      - 43
+      - 53
+      - 55
+      - 60
+      2:
+      - 1
+      - 5
+      - 37
+      - 38
+      - 41
+      - 43
+      - 53
+      - 55
+      - 60
+      3:
+      - 13
+      - 16
+      - 23
+      4: 3.8.20
+      5: 0.15.8
+      8:
+      - 5
